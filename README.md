@@ -20,7 +20,7 @@ A statistical analysis of whether caffeinated and caffeine-free energy drinks pr
 
 The estimated mean change was lower in the caffeinated group, but the difference was not statistically significant at the 0.05 level. The confidence interval includes zero; the study does not establish that the treatments are equivalent.
 
-![Glucose Change by Treatment](glucose_change.png)
+![Glucose Change by Treatment](./visualizations/glucose_change.png)
 
 *Supplemental portfolio figure generated from the shared data using Python; the original statistical analysis is in the R/Quarto report.*
 
